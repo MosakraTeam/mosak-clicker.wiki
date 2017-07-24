@@ -1,0 +1,1 @@
+* [https://www.spriters-resource.com/](https://www.spriters-resource.com/) - zasadniczo to dużo spritów ze starych gier
