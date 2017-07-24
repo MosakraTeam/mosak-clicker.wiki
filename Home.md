@@ -1,0 +1,1 @@
+Witajta w wiki Mosakowego Clickera xD
